@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Print / Save as PDF chesetappudu navbar and buttons kanipinchakunda */
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+}
